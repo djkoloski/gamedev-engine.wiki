@@ -11,3 +11,4 @@
 * Shove everything into the GE::Math namespace
 * Add functions to translate/rotate/scale with matrices
 * General cleanup (like, unrolling loops)
+* Write unit tests
