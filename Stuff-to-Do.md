@@ -1,6 +1,4 @@
-# Stuff to Do
-
-## Math
+# Math
 
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
