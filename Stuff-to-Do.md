@@ -1,5 +1,7 @@
 # Math
 
+*Oh jesus I never wrote a Matrix4 multiplication function
+ * Damn
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
 * Different Matrix4 inverse function
