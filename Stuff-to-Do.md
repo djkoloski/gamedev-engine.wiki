@@ -1,6 +1,6 @@
 # Math
 
-*Oh jesus I never wrote a Matrix4 multiplication function
+* Oh jesus I never wrote a Matrix4 multiplication function
  * Damn
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
