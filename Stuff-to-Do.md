@@ -1,10 +1,15 @@
+# Everything
+* Pick a unit test framework
+ * Heavily considering [Google Test](https://github.com/google/googletest).
+* Decide on some way of documenting code
+ * Doxygen?
+* After a few weeks of work and getting things to compile, reevaluate goals.
+
 # Containers
 * Currently getting "Vector" implementation working.
 
 # Math
-
 * Write unit tests (high priority!)
- * Heavily considering [Google Test](https://github.com/google/googletest).
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
 * Use a different Matrix4 inverse function (as well as Matrix4 determinant)
