@@ -1,13 +1,16 @@
 * Math:
-    * #include <cmath>
-    * Vec2f
-        * - definitely a 32 bit float
-    * Vector3
-    * Vector4
-    * Mat2x2
-    * Mat3x3
-    * Mat4x4
-    * Quaternion
+    * Relies on cmath
+    * The following are templated:
+        * Vector2
+        * Vector3
+        * Vector4
+        * Matrix2
+        * Matrix3
+        * Matrix4
+        * Quaternion
+    * Noise functions
+    * Smoothing functions
+    * Splines
     * Members:
         * David
         * Ryan
@@ -19,7 +22,11 @@
     * Arrays
     * Vectors
     * Strings
+    * Lists
+    * Map
+    * Hashsets
     * Hashmaps
+    * Heaps
     * Members:
         * David
         * Philip
@@ -48,17 +55,8 @@
     * OSX
         * Ryan
         * Levin
-
-* Math:
-    * Noise functions
-    * Smoothing functions
-    * Splines
-* Containers:
-    * Lists
-    * Map
-    * Set
-    * Hashsets
-    * Heaps
-* Platforms:
+* Mobile Platforms:
     * Android
+        * Possible variations: TV, Wear (unlikely)
     * iOS
+        * Possibly Android TV
