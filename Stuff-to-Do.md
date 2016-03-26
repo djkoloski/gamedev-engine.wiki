@@ -4,6 +4,7 @@
 # Math
 
 * Write unit tests (high priority!)
+ * Heavily considering [Google Test](https://github.com/google/googletest).
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
 * Use a different Matrix4 inverse function (as well as Matrix4 determinant)
