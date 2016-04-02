@@ -10,6 +10,7 @@
 
 # Math
 * Write unit tests (high priority!)
+* Write function to generate OpenGL perspective matrix
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
 * Use a different Matrix4 inverse function (as well as Matrix4 determinant)
