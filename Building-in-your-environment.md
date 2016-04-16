@@ -6,7 +6,7 @@ Our build system currently supports the following compilers:
 - Linux g++/clang++
 - OSX clang++
 
-We use [CMake](https://cmake.org/) to generate our project files. To get the engine compiling and running on your platform:
+We use [CMake](https://cmake.org/) to generate our project files. If you're not sure which platforms your environment supports, open a command line / terminal / shell and run `cmake --help`. To get the engine compiling and running on your platform:
 
 1. Clone the repository
 2. Make an `engine/build` folder
