@@ -1,15 +1,14 @@
 # Everything
-* Pick a unit test framework
- * Heavily considering [Google Test](https://github.com/google/googletest).
 * Decide on some way of documenting code
  * Doxygen?
 * After a few weeks of work and getting things to compile, reevaluate goals.
 
 # Containers
 * Currently getting "Vector" implementation working.
+* Write unit tests
 
 # Math
-* Write unit tests (high priority!)
+* Finish unit tests (high priority!)
 * Write function to generate OpenGL perspective matrix
 * Templated Vector/Matrix/Quaternion class
  * Typedefs too
